@@ -27,4 +27,11 @@ As a developer using the Stripe API you can:
 - Deal with disputes
 - Create files
 
+You can use the balance GET command to find the amount of balance on a credit card:
+Only a **GET** command is possible for this function
+
+The endpoint is
+
+**{{baseUrl}}/v1/balance**
+
 
