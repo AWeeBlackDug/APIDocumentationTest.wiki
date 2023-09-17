@@ -34,9 +34,22 @@ The endpoint is
 
 **{{baseUrl}}/v1/balance**
 
+Responses:
 Responses will return standard codes.
 
 Status code `200: OK` looks like:
 
 { "object": "balance", "available": [ { "amount": 0, "currency": "gbp", "source_types": { "card": 0 } } ], "livemode": false, "pending": [ { "amount": 0, "currency": "gbp", "source_types": { "card": 0 } } ] }
+
+### Parameters:
+
+`parameter1` - this is when you should use it; optional/mandatory; do we have prefixed values; do we have an example...
+
+Status code `400 Bad Request`
+
+{ "error": { "code": "parameter_unknown", "doc_url": "https://stripe.com/docs/error-codes/parameter-unknown", "message": "Received unknown parameter: parameter1", "param": "parameter1", "request_log_url": "https://dashboard.stripe.com/test/logs/req_g8sA5sOGsDJIBa?t=1694974192", "type": "invalid_request_error" } }
+
+
+
+
 
