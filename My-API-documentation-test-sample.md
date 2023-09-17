@@ -34,4 +34,9 @@ The endpoint is
 
 **{{baseUrl}}/v1/balance**
 
+Responses will return standard codes.
+
+Status code `200: OK` looks like:
+
+{ "object": "balance", "available": [ { "amount": 0, "currency": "gbp", "source_types": { "card": 0 } } ], "livemode": false, "pending": [ { "amount": 0, "currency": "gbp", "source_types": { "card": 0 } } ] }
 
